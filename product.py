@@ -25,13 +25,13 @@ class Product:
             
     @property
     def quantity(self):
-        return self.quantity        
+        return self._quantity        
 
     @quantity.setter
     def quantity(self, value):
         if not isinstance(value, (int, float)) or value <= 0:
             raise ValueError("Cantitatea trebuie sa fie un numar mai mare decat 0.")
-        self.quantity = float(value)
+        self._quantity = float(value)
 
     def display_info(self):  
         return f"Produsul: {self.name}, pretul: {self.__price}, cantitate: {self.quantity},"
