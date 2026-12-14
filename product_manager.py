@@ -18,7 +18,7 @@ class ProductManager:
             print("\n--- Lista Produselor Disponibile ---")
             for product in self.products:
                 # Presupune că obiectul product are atributele name, price și quantity
-                return f"Produs: {product.name} | Preț: {product.price} RON | Cantitate: {product.quantity}"
+                print(f"Produs: {product.name} | Preț: {product.price} RON | Cantitate: {product.quantity}")
 
     def remove_product(self, product_name):
         """Elimină un produs din listă după nume."""
@@ -32,4 +32,4 @@ class ProductManager:
     def total_inventory_value(self):
         """Calculează și afișează valoarea totală a tuturor produselor."""
         total = sum(product.price * product.quantity for product in self.products)        
-        return f"\nValoarea totală a inventarului: {total:.2f} RON"
+        print(f"\nValoarea totală a inventarului: {total:.2f} RON")
